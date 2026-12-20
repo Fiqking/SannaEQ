@@ -1,0 +1,19 @@
+<resources>
+    <color name="forest_deep">#111A13</color>
+    <color name="forest">#1E2B20</color>
+    <color name="forest_light">#293A2B</color>
+
+    <color name="pineapple">#F6C945</color>
+    <color name="leaf">#78A94B</color>
+
+    <color name="surface">#19231B</color>
+    <color name="surface_elevated">#222E24</color>
+    <color name="surface_border">#344234</color>
+
+    <color name="text_primary">#F4F5EC</color>
+    <color name="text_secondary">#A8B3A2</color>
+    <color name="text_muted">#748171</color>
+
+    <color name="status_success">#8BCB75</color>
+    <color name="status_error">#FF8A80</color>
+</resources>

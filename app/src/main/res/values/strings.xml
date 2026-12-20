@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SannaEQ</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_equalizer">Equalizer</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_settings">Settings</string>
+</resources>

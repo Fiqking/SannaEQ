@@ -1,0 +1,49 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/forest_deep">
+
+    <FrameLayout
+        android:id="@+id/pageContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/nav_height"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/surface"
+        android:elevation="12dp">
+
+        <TextView
+            android:id="@+id/navDashboard"
+            style="@style/NavigationItem"
+            android:text="⌂&#10;Home"
+            android:contentDescription="@string/nav_dashboard" />
+
+        <TextView
+            android:id="@+id/navEqualizer"
+            style="@style/NavigationItem"
+            android:text="♫&#10;Equalizer"
+            android:contentDescription="@string/nav_equalizer" />
+
+        <TextView
+            android:id="@+id/navPresets"
+            style="@style/NavigationItem"
+            android:text="≋&#10;Presets"
+            android:contentDescription="@string/nav_presets" />
+
+        <TextView
+            android:id="@+id/navSettings"
+            style="@style/NavigationItem"
+            android:text="⚙&#10;Settings"
+            android:contentDescription="@string/nav_settings" />
+
+    </LinearLayout>
+
+</LinearLayout>
